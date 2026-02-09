@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ambiente Virtual
+venv/
+.venv/
+env/
+ENV/
+.env
+
+# Django
+db.sqlite3
+media/
+*.log
+local_settings.py
+
+# IDEs (VS Code/PyCharm)
+.vscode/
+.idea/
+*.swp
+
+# Sistema Operacional
+.DS_Store
+Thumbs.db
